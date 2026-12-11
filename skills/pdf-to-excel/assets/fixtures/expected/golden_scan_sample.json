@@ -1,0 +1,13 @@
+{
+  "file": "assets/fixtures/scan_sample.pdf",
+  "recipe": "auto",
+  "pages": 1,
+  "degraded": true,
+  "fields": {},
+  "totals": {},
+  "tables": [],
+  "notes": [
+    "no text layer and OCR unavailable (tesseract/pytesseract missing) — fields limited to layout tables",
+    "nothing extractable: no text layer, no tables — needs OCR or a better source"
+  ]
+}

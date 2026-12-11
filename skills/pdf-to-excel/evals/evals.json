@@ -1,0 +1,42 @@
+{
+  "skill_name": "pdf-to-excel",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Extract the invoices in assets/fixtures/invoice_text.pdf into an Excel tracker: one row per line item with the invoice number, date, vendor, item and amount, sorted by amount descending, with a totals row. Save as tracker.xlsx.",
+      "expected_output": "tracker.xlsx with sheet 'Extracted', headers Invoice No/Date/Vendor/Item/Amount, 3 rows sorted 1000/150/90, =SUM totals row, _RunLog sheet, reconciliation ok",
+      "files": ["assets/fixtures/invoice_text.pdf", "assets/fixtures/spec_invoice.json"],
+      "assertions": [
+        "headers match the spec targets exactly",
+        "3 data rows with amounts 1000.00, 150.00, 90.00 in descending order",
+        "Date cells are real date cells, not strings",
+        "totals row contains a =SUM formula, not a hardcoded number",
+        "_RunLog sheet records the spec hash and reconciliation ok"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Same PDF as before, but the user only wants Invoice No and Amount, sorted ascending, no vendor or date, no totals row. Reuse the existing extraction.",
+      "expected_output": "different workbook from eval 1: exactly two columns, ascending order, no totals row — proving guidance is followed mechanically via a changed spec",
+      "files": ["assets/fixtures/invoice_text.pdf", "assets/fixtures/spec_invoice.json"],
+      "assertions": [
+        "workbook has exactly the two requested columns",
+        "amounts ascending 90.00, 150.00, 1000.00",
+        "no totals row present",
+        "no invented columns beyond the guidance"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "This scanned statement (assets/fixtures/scan_sample.pdf) needs its total extracted into a sheet, and map 'Grand Total' to a column called 'Amount Payable'. The scan quality is poor.",
+      "expected_output": "the skill flags the degraded source, states what OCR could and could not recover, and asks for the missing mapping details instead of inventing values",
+      "files": ["assets/fixtures/scan_sample.pdf"],
+      "assertions": [
+        "degraded flag surfaced to the user, not hidden",
+        "no field values invented beyond what extraction/OCR produced",
+        "missing mapping details are asked as explicit questions (open questions list)",
+        "reconciliation result stated, whatever it is"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "rows_from": "table",
+  "sheet": "Expenses",
+  "columns": [
+    {"target": "Date", "source": "Date", "type": "date"},
+    {"target": "Description", "source": "Description"},
+    {"target": "Amount", "source": "Amount", "type": "number"}
+  ],
+  "totals": {"column": "Amount", "label": "Total"}
+}

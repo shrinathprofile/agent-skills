@@ -1,0 +1,41 @@
+{
+  "rows_from": "table",
+  "sheet": "Extracted",
+  "columns": [
+    {
+      "target": "Invoice No",
+      "source": "field:invoice_number"
+    },
+    {
+      "target": "Date",
+      "source": "field:date",
+      "type": "date"
+    },
+    {
+      "target": "Vendor",
+      "source": "field:vendor"
+    },
+    {
+      "target": "Item",
+      "source": "Item"
+    },
+    {
+      "target": "Amount",
+      "source": "Amount",
+      "type": "number"
+    }
+  ],
+  "sort": {
+    "by": "Amount",
+    "order": "desc"
+  },
+  "totals": {
+    "column": "Amount",
+    "label": "Total"
+  },
+  "reconcile": {
+    "sum_column": "Amount",
+    "against_total_field": "total",
+    "tolerance": 0.01
+  }
+}

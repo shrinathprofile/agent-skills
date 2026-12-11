@@ -1,0 +1,72 @@
+{
+  "file": "assets/fixtures/tables_sample.pdf",
+  "recipe": "auto",
+  "pages": 1,
+  "degraded": false,
+  "fields": {},
+  "totals": {},
+  "tables": [
+    {
+      "page": 1,
+      "headers": [
+        "Date",
+        "Description",
+        "Amount"
+      ],
+      "rows": [
+        [
+          "2026-03-01",
+          "Flight",
+          "113.50"
+        ],
+        [
+          "2026-03-02",
+          "Hotel",
+          "127.00"
+        ],
+        [
+          "2026-03-03",
+          "Taxi",
+          "140.50"
+        ],
+        [
+          "2026-03-04",
+          "Client dinner",
+          "154.00"
+        ],
+        [
+          "2026-03-05",
+          "Train",
+          "167.50"
+        ],
+        [
+          "2026-03-06",
+          "Parking",
+          "181.00"
+        ],
+        [
+          "2026-03-07",
+          "Conference fee",
+          "194.50"
+        ],
+        [
+          "2026-03-08",
+          "Phone",
+          "208.00"
+        ],
+        [
+          "2026-03-09",
+          "Courier",
+          "221.50"
+        ],
+        [
+          "2026-03-010",
+          "Supplies",
+          "235.00"
+        ]
+      ],
+      "confidence": "matched"
+    }
+  ],
+  "notes": []
+}

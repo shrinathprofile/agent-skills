@@ -1,0 +1,71 @@
+{
+  "file": "assets/fixtures/invoice_text.pdf",
+  "recipe": "auto",
+  "pages": 1,
+  "degraded": false,
+  "fields": {
+    "invoice_number": {
+      "value": "INV-2026-0114",
+      "confidence": "matched",
+      "page": 1
+    },
+    "date": {
+      "value": "2026-11-02",
+      "confidence": "matched",
+      "page": 1
+    },
+    "vendor": {
+      "value": "Nordwind Supply GmbH",
+      "confidence": "matched",
+      "page": 1
+    },
+    "total": {
+      "value": "1240.00",
+      "confidence": "matched",
+      "page": 1
+    },
+    "vat": {
+      "value": "248.00",
+      "confidence": "matched",
+      "page": 1
+    },
+    "grand_total": {
+      "value": "1488.00",
+      "confidence": "matched",
+      "page": 1
+    }
+  },
+  "totals": {
+    "total": 1240.0,
+    "grand_total": 1488.0
+  },
+  "tables": [
+    {
+      "page": 1,
+      "headers": [
+        "Item",
+        "Qty",
+        "Amount"
+      ],
+      "rows": [
+        [
+          "Consulting",
+          "1",
+          "1000.00"
+        ],
+        [
+          "Hosting",
+          "1",
+          "150.00"
+        ],
+        [
+          "Support",
+          "1",
+          "90.00"
+        ]
+      ],
+      "confidence": "matched"
+    }
+  ],
+  "notes": []
+}
