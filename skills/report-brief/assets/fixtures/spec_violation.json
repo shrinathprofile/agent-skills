@@ -1,0 +1,90 @@
+{
+  "title": "Sales Performance Report \u2014 North Sales Team",
+  "audience": "North sales team leads; monthly performance review",
+  "purpose": "Show monthly sales versus target so the team sees where they stand and what is off",
+  "decision_questions": [
+    "only one question"
+  ],
+  "pages": [
+    {
+      "name": "Overview",
+      "intent": "monthly sales versus target at a glance, current fiscal year",
+      "serves": [
+        9
+      ],
+      "visuals": [
+        {
+          "type": "kpi",
+          "label": "Total Sales",
+          "measure": "Total Sales",
+          "sample": 1240000,
+          "delta": "+5% vs target"
+        },
+        {
+          "type": "kpi",
+          "label": "Variance %",
+          "measure": "Variance %",
+          "sample": 4.8,
+          "delta": "target 1240000"
+        },
+        {
+          "type": "line",
+          "title": "Monthly sales vs target",
+          "measure": "Total Sales",
+          "dimension": "Month",
+          "sample": {
+            "Apr": 92000,
+            "May": 101000,
+            "Jun": 98000,
+            "Jul": 110000,
+            "Aug": 104500,
+            "Sep": 118000
+          }
+        }
+      ]
+    },
+    {
+      "name": "Region Detail",
+      "intent": "locate where performance is leaking by region and product category",
+      "serves": [
+        1
+      ],
+      "visuals": [
+        {
+          "type": "bar",
+          "title": "Sales by region",
+          "dimension": "Region",
+          "sample": {
+            "North": 340000,
+            "South": 310000,
+            "East": 295000,
+            "West": 295000
+          }
+        },
+        {
+          "type": "donut",
+          "title": "Mix by product category",
+          "measure": "Total Sales",
+          "dimension": "Category",
+          "sample": {
+            "Hardware": 520000,
+            "Software": 410000,
+            "Services": 310000
+          }
+        }
+      ]
+    }
+  ],
+  "design_identity": {
+    "theme": "org-theme (corporate, no custom colors)",
+    "signature": "single accent on the focus measure; KPIs as value + small variance"
+  },
+  "delivery_target": {
+    "surface": "Teams / M365 Copilot",
+    "page_size": "1280x720",
+    "mobile": "not required"
+  },
+  "open_questions": [
+    "Targets monthly or quarterly \u2014 not settled in the meeting (raised by Shrini)"
+  ]
+}

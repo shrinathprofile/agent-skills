@@ -1,0 +1,25 @@
+WEBVTT
+
+00:00:02.000 --> 00:00:08.000
+<v Shrini> Welcome everyone. Today we scope the sales performance report for the North sales team.
+
+00:00:09.000 --> 00:00:15.000
+<v Shrini> The first decision: the report must show monthly sales versus target for the current fiscal year.
+
+00:00:16.000 --> 00:00:24.000
+<v Priya> Agreed. I also need it split by region — North, South, East, West — with drill-down to product category.
+
+00:00:25.000 --> 00:00:31.000
+<v Marcus> The data comes from the SalesDW model. Measures: Total Sales, Sales Target, and Variance %.
+
+00:00:32.000 --> 00:00:40.000
+<v Shrini> Decision two: we use the corporate theme and the standard KPI layout. No custom colors.
+
+00:00:41.000 --> 00:00:50.000
+<v Priya> Action for me: send the region hierarchy from SalesDW by Friday.
+
+00:00:51.000 --> 00:00:58.000
+<v Marcus> Action for me: confirm Variance % calculation with Finance before we build.
+
+00:00:59.000 --> 00:01:05.000
+<v Shrini> Open question: should targets be monthly or quarterly? We didn't settle that.

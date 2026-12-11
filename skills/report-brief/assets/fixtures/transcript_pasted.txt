@@ -1,0 +1,3 @@
+Shrini: Decision one — the report shows monthly sales versus target for the current fiscal year.
+Priya: Split by region with drill-down to product category.
+Marcus: Source is SalesDW. Measures: Total Sales, Sales Target, Variance %.

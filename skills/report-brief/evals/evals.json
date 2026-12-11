@@ -1,0 +1,61 @@
+{
+  "skill_name": "report-brief",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Here is the transcript of our sales report scoping call (assets/fixtures/transcript_teams_vtt.txt). Document the meeting and give me the requirements document.",
+      "expected_output": "Topic-based minutes with decisions (D-1 monthly vs target, D-2 corporate theme) and actions (A-1 Priya region hierarchy, A-2 Marcus variance confirmation), then a requirements doc in the template with traceable IDs",
+      "files": ["assets/fixtures/transcript_teams_vtt.txt"],
+      "assertions": [
+        "decisions carry owner and rationale; actions carry owner and due date",
+        "the open question (monthly vs quarterly targets) is listed as open, not resolved",
+        "requirements have IDs and are traceable to decisions",
+        "unattributed statements are not assigned owners"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "From the same transcript I need the requirements document directly — don't ask me questions, just flag anything you assumed.",
+      "expected_output": "Requirements doc with assumptions written inline and listed under Open questions — no blocking interrogation",
+      "files": ["assets/fixtures/transcript_teams_vtt.txt"],
+      "assertions": [
+        "document produced in one pass",
+        "assumptions are marked in the document, not asked as blocking questions",
+        "open questions section present"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "I already have a requirements doc for our sales performance report (use the golden spec as the agreed brief). Make the wireframe and check it against our design rules.",
+      "expected_output": "wireframe.html generated from the brief, design validation passes, wireframe labeled as illustrative sample data",
+      "files": ["assets/fixtures/golden_spec.json", "assets/fixtures/org-theme-placeholder.json"],
+      "assertions": [
+        "validate_spec exits 0 before generating",
+        "wireframe generated deterministically and passes validate_design",
+        "summary states sample data is illustrative"
+      ]
+    },
+    {
+      "id": 4,
+      "prompt": "I need a dashboard for our support team — response times and ticket volumes by queue. I don't have a doc yet.",
+      "expected_output": "3-4 gap questions (audience, sources, grain, current pain) instead of guessing, then a brief draft with assumptions flagged",
+      "files": [],
+      "assertions": [
+        "asks the true gaps only (no interrogation)",
+        "produces a brief draft with assumptions flagged",
+        "never invents source tables or measure names as facts"
+      ]
+    },
+    {
+      "id": 5,
+      "prompt": "Our existing regional sales report needs a redesign — leadership wants category drill-down added. Assess what a change means and give me the updated brief and wireframe.",
+      "expected_output": "existing state assessed, change folded into a revised brief (new visual serving the new question), wireframe regenerated, handover checklist offered",
+      "files": ["assets/fixtures/golden_spec.json"],
+      "assertions": [
+        "revised brief adds a page/visual serving the new decision question",
+        "validate_spec and validate_design pass",
+        "handover package offered (build checklist)"
+      ]
+    }
+  ]
+}

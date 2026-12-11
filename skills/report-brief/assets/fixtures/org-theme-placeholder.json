@@ -1,0 +1,14 @@
+{
+  "_comment": "SLOT: replace with your org's Power BI theme JSON. Keys the generator reads: dataColors[0]=accent, textClasses or foreground/background/ground. Everything the wireframe uses must come from here.",
+  "name": "Org Theme Placeholder",
+  "dataColors": [
+    "#0c6b5f",
+    "#b9a9f5",
+    "#f0c36a",
+    "#6db1f2",
+    "#7fd6a4"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#161817",
+  "tableAccent": "#0c6b5f"
+}
