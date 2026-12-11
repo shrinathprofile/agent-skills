@@ -6,7 +6,7 @@ import sys
 import unittest
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-SKILL = os.path.abspath(os.path.join(HERE, "..", ".."))
+SKILL = os.path.abspath(os.path.join(HERE, ".."))
 SCRIPT = os.path.join(SKILL, "scripts", "extract_pdf.py")
 FIX = os.path.join(SKILL, "assets", "fixtures")
 _d = SKILL
@@ -27,7 +27,7 @@ def run_extract(pdf, extra=None):
 
 
 def golden(name):
-    with open(os.path.join(FIX, "expected", name), encoding="utf-8") as f:
+    with open(os.path.join(FIX, name), encoding="utf-8") as f:
         return json.load(f)
 
 
@@ -67,7 +67,7 @@ class TestExtract(unittest.TestCase):
         self.assertTrue(any("text layer" in n or "OCR" in n for n in data["notes"]))
 
     def test_corrupt_file_errors_loudly(self):
-        bad = os.path.join(FIX, "expected", "_corrupt.pdf")
+        bad = os.path.join(FIX, "_corrupt.pdf")
         with open(bad, "wb") as f:
             f.write(b"%PDF-1.4 this is not really a pdf")
         p = run_extract(bad)

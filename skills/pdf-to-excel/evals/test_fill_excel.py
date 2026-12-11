@@ -11,7 +11,7 @@ from datetime import datetime
 from openpyxl import load_workbook
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-SKILL = os.path.abspath(os.path.join(HERE, "..", ".."))
+SKILL = os.path.abspath(os.path.join(HERE, ".."))
 FIX = os.path.join(SKILL, "assets", "fixtures")
 SCRIPTS = os.path.join(SKILL, "scripts")
 _d = SKILL

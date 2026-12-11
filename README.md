@@ -7,12 +7,12 @@ runners (Claude Code, M365 Copilot Agent Builder) with local eval harnesses.
 
 | Skill | What it does | Evals |
 | --- | --- | --- |
-| [`skills/pdf-to-excel`](skills/pdf-to-excel/) | Extract structured data from PDFs (text, tables, scanned/OCR) and fill an Excel workbook following the user's explicit mapping guidance — captured as a validated `mapping-spec.json`, applied mechanically | 12 script checks, no LLM needed — `bash skills/pdf-to-excel/evals/script_evals/run_all.sh` |
+| [`skills/pdf-to-excel`](skills/pdf-to-excel/) | Extract structured data from PDFs (text, tables, scanned/OCR) and fill an Excel workbook following the user's explicit mapping guidance — captured as a validated `mapping-spec.json`, applied mechanically | 12 script checks, no LLM needed — `bash skills/pdf-to-excel/evals/run_all.sh` |
 
 ## Running the evals
 
 ```bash
-bash skills/pdf-to-excel/evals/script_evals/run_all.sh
+bash skills/pdf-to-excel/evals/run_all.sh
 # PYTHON=/path/to/python bash ... to override the interpreter
 ```
 

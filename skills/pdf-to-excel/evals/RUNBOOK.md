@@ -3,13 +3,13 @@
 ## Tier 1 — script checks (local, no LLM, seconds)
 
 ```bash
-bash evals/script_evals/run_all.sh
+bash evals/run_all.sh
 ```
 
 Or point PYTHON at any interpreter that has pdfplumber, pypdf, openpyxl:
 
 ```bash
-PYTHON=/path/to/python bash evals/script_evals/run_all.sh
+PYTHON=/path/to/python bash evals/run_all.sh
 ```
 
 12 checks across two files:
@@ -44,5 +44,5 @@ the shipped package never grows from testing.
 ## Regenerating fixtures
 
 `../pdf-to-excel-workspace/make_fixtures.py` (dev tool, not shipped) rebuilds
-the three sample PDFs. Golden JSONs in `assets/fixtures/expected/` are the
+the three sample PDFs. Golden JSONs in `assets/fixtures/` are the
 extraction contract — regenerate deliberately, review the diff, commit.

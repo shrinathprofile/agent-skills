@@ -103,7 +103,7 @@ Write 2–3 rows, check them, then commit the rest:
 
 ## Verify this skill itself
 
-`bash evals/script_evals/run_all.sh` — 12 script-level checks, no LLM needed
+`bash evals/run_all.sh` — 12 script-level checks, no LLM needed
 (see `evals/RUNBOOK.md`). If you change a script or a spec fixture, run it.
 
 ## Reference map
